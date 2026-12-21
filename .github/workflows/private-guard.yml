@@ -1,0 +1,26 @@
+name: Drafts never public
+
+# The weekly marketing pack drafts (packs/) and notes (*.md) must NEVER be served by the website (advisor 21 Dec).
+# On every PR and push: repo check (.assetsignore + any wrangler config). After a merge to main: the live site must
+# answer 404 for every packs/ file. A red run = GitHub e-mails the founder; tell Claude.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - name: Guard tests
+        run: python3 -m unittest discover -s tools -p "test_*.py"
+      - name: Repo check (nothing in packs/ or *.md is uploaded)
+        run: python3 tools/check_private.py
+      - name: Live check after the deploy (404 for packs/)
+        if: github.event_name == 'push'
+        run: python3 tools/check_private.py --live
