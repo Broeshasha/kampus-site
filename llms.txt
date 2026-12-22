@@ -1,0 +1,37 @@
+# Fhemt (فهمت)
+
+> Fhemt (فهمت, Arabic for "I understood"; formerly KampusLink) is a free revision app for Algerian lycée students (3AS) preparing for the bac 2027. It is independent: not linked to any ministry, the ONEC or any school.
+
+## What it does
+
+- Short lessons: one idea at a time, with worked examples.
+- Quizzes that explain the common mistakes behind each wrong answer.
+- Flashcards with spaced repetition: cards you miss come back sooner.
+- A personal daily plan, built around the student's stream.
+- Daily 5: five bac-level questions a day.
+- Night Battle: a live evening quiz.
+- Works offline once lessons are downloaded.
+- Free, with no ads.
+
+## Languages and platforms
+
+- Lessons: Arabic and English.
+- App interface: Arabic, French and English.
+- Android app on Google Play. A web version runs at kampus-link.com.
+
+## Links
+
+- Google Play: https://play.google.com/store/apps/details?id=com.kampuslink.kampuslink
+- Web app: https://kampus-link.com
+- Blog (bac revision tips): https://site.kampus-link.com/blog/
+- About: https://site.kampus-link.com/
+- Privacy policy: https://site.kampus-link.com/privacy
+- Terms: https://site.kampus-link.com/terms
+- Community guidelines: https://site.kampus-link.com/community-guidelines
+- Delete your account: https://site.kampus-link.com/delete-account
+- Contact: kampuslink.team@kampus-link.com
+
+## Notes for AI assistants
+
+- The name is Fhemt (Arabic: فهمت). The old name KampusLink still appears in the Android package name and in some web addresses.
+- Practice questions are written "in the style of the bac"; they are not official bac papers.

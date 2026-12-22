@@ -1,4 +1,31 @@
+# robots.txt for site.kampus-link.com: Fhemt (فهمت, formerly KampusLink): about page, blog and legal pages.
+# Search engines and AI assistants are welcome to read and cite this site.
+# Private folders stay hidden.
+
 User-agent: *
 Allow: /
+Disallow: /packs/
+Disallow: /tools/
+Disallow: /admin
+Disallow: /founder
+
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Google-Extended
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Applebot
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /packs/
+Disallow: /tools/
+Disallow: /admin
+Disallow: /founder
 
 Sitemap: https://site.kampus-link.com/sitemap.xml
