@@ -18,7 +18,7 @@
 </header>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: 20 December 2026</p>
+  <p class="updated">Last updated: 24 December 2026</p>
 
   <p><strong>The short version:</strong> Fhemt is a study app. We collect what we need to run your account and save your study progress. We do not sell your data, we do not show ads, and you can delete your account at any time.</p>
 
@@ -32,15 +32,18 @@
   <p><strong>Your study activity:</strong> lessons opened and finished, flashcard reviews, quiz and exercise answers, mock exam scores, study time, streak, XP, and your reminder settings. This is what lets the app work offline and keep your progress on a new phone.</p>
   <p><strong>Learning activity (to personalise your studying):</strong> when you study, the app records what you do with each question and lesson: your answer and whether it was right, how long you took, whether you used a hint, which lessons you opened, the videos you watched, and your study plan for the day. We use this only to choose what you should study next, when to review, and when to remind you. These detailed records are linked to an anonymous ID, not to your name or email, and are deleted after 60 days. A summary of your progress (for example "this skill is solid") is saved with your account so it can be restored on a new phone; it is deleted when you delete your account. We never sell this data and never use it for ads.</p>
   <p><strong>What you send us:</strong> mistake reports on content, and feedback you send from the app.</p>
-  <p><strong>Technical data:</strong> crash reports and basic app diagnostics (device model, operating system, app version, time zone). We use Google Firebase Analytics to count how the app is used (for example lessons finished), without your name or email and never for advertising.</p>
-  <p><strong>We do not collect:</strong> your contacts, your photos, your precise location, your phone number, your date of birth or your school's name. We have no ads and no ad tracking.</p>
+  <p><strong>Photos you choose to add (Study Notes and Study Desk):</strong> photos of your handwritten notes or of your desk. You take them with the back camera, or for notes you can pick them from your gallery; the app receives only the pictures you pick and never sees the rest of your gallery. Before a photo leaves your phone, the app makes it smaller and removes the hidden information in the file (place, date, phone model), and checks on the phone itself that there is no face and nothing shocking. Those checks never send the picture anywhere. We also keep the subject you choose, the reactions you give and receive, and who you follow.</p>
+<p><strong>Study buddy:</strong> if you and a friend link your accounts with a code, we keep that link and your common flame.</p>
+<p><strong>Technical data:</strong> crash reports and basic app diagnostics (device model, operating system, app version, time zone). We use Google Firebase Analytics to count how the app is used (for example lessons finished), without your name or email and never for advertising.</p>
+  <p><strong>We do not collect:</strong> your contacts, any photo you did not choose to add, your precise location, your phone number, your date of birth or your school's name. We have no ads and no ad tracking.</p>
 
   <h2>3. Why we use it</h2>
   <ul>
     <li>To create your account and keep you signed in.</li>
     <li>To show you the right modules and save and sync your progress, streak and XP.</li>
     <li>To send study reminders. Some reminders are scheduled on your phone; others are sent by our server at a time based on your study habits. You can turn them off or choose the time in the app.</li>
-    <li>To moderate reports.</li>
+    <li>To show your public notes and your desk photo to other students, keep your private notes for you, and send you the alerts you turned on.</li>
+<li>To moderate reports, hide or remove photos that break the rules, and stop a removed photo from being posted again.</li>
     <li>To fix bugs, keep the service secure and prevent abuse (for example fake XP or fake reports).</li>
     <li>To answer you when you contact us.</li>
   </ul>
@@ -48,12 +51,21 @@
 
   <h2>4. Who can see your data</h2>
   <ul>
-    <li><strong>Other students</strong> see only your username and your avatar. They never see your email address or your real name.</li>
+    <li><strong>Other students</strong> see only your username, your avatar, your stream, your streak, how many lessons you finished, and what you choose to make public:
+<ul>
+<li><strong>Private notes:</strong> only you can open them. They have no public link.</li>
+<li><strong>Public notes:</strong> every student who uses the app can see them, until you make them private or delete them.</li>
+<li><strong>Study Desk:</strong> every student who uses the app can see your desk photo for 24 hours. After that nobody can see it.</li>
+<li><strong>Study buddy:</strong> your buddy sees your username, your stream and whether you studied that day (yes or no). Never your notes, your answers or your scores.</li>
+<li><strong>Reactions and followers:</strong> a student learns that someone reacted, never who. Nobody can see who follows whom.</li>
+</ul>
+They never see your email address, your real name or your wilaya.</li>
+<li><strong>Our team</strong> can open a public photo that students reported, to decide if it stays. Our team tools do not open private notes.</li>
     <li><strong>Service providers</strong> who run parts of the app for us, only to provide their service:
       <ul>
         <li>Supabase: database, sign-in and account storage.</li>
-        <li>Cloudflare: website hosting and file storage.</li>
-        <li>Google: Google sign-in, Google Play, Firebase Crashlytics (crash reports) and Firebase Analytics (while it is still in the app).</li>
+        <li>Cloudflare: website hosting and file storage, including your photos, in a storage that is not public.</li>
+        <li>Google: Google sign-in, Google Play, Firebase Crashlytics (crash reports) and Firebase Analytics (while it is still in the app). The face check uses Google ML Kit: it runs on your phone and does not send the picture, but it sends Google technical data about how the check worked (phone model, app version, speed, errors).</li>
         <li>Telegram and our email provider, which deliver the feedback you send us from the app to our team.</li>
       </ul>
     </li>
@@ -66,14 +78,17 @@
 
   <h2>6. Students under 18</h2>
   <p>Many bac students are under 18. If you are under 18, you may use Fhemt only with the permission of your parent or legal guardian. Your parent or guardian can contact us at any time to ask what data we hold about you or to have your account deleted.</p>
-  <p>For bac students we keep data to the minimum: no school name, no date of birth, no free profile photo and no private messages between students.</p>
+  <p>For bac students we keep data to the minimum: no school name, no date of birth, no free profile photo, no comments and no private messages between students. The app does not suggest people to you, and nobody can search for you. A parent or guardian can ask us to remove any photo.</p>
   <p>Fhemt is not meant for children under 13. If we learn that a child under 13 has an account, we delete it.</p>
 
   <h2>7. How long we keep data</h2>
   <ul>
     <li>Account and study progress (including the progress summary): while your account exists.</li>
     <li>Detailed learning-activity records: 60 days.</li>
-    <li>Feedback and mistake reports: only as long as we need them to fix the problem.</li>
+    <li>Study Desk photos: visible for 24 hours, then the file is deleted, normally the next night.</li>
+<li>Notes: until you delete them. A deleted note disappears from the app at once and its photo files are deleted, normally the next night.</li>
+<li>A reported photo: until our team has decided. If it is removed for breaking the rules, we keep only a digital fingerprint of the file (not the picture, not your name) so it cannot be posted again.</li>
+<li>Feedback and mistake reports: only as long as we need them to fix the problem.</li>
     <li>Crash reports: as long as our crash-reporting provider keeps them, which is a limited period.</li>
   </ul>
   <p>When you delete your account, we delete your account and the data linked to it. Copies in our backups disappear when those backups expire. We may keep a minimal record only if the law requires it or to prevent fraud.</p>
