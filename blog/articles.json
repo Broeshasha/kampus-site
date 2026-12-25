@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "slug": "jadawl-ataghayurat-maths-bac",
+  "lang": "ar",
+  "title": "دليل مبسط لدرس جدول التغيرات في مادة الرياضيات",
+  "description": "تعلم كيفية حساب المشتقة وتعيين جدول التغيرات والقيم الحدية بطريقة سهلة وبسيطة لتحضير امتحان البكالوريا.",
+  "date": "2026-12-21"
+ },
+ {
+  "slug": "reconnaitre-methode-philosophie-bac",
+  "lang": "fr",
+  "title": "Philosophie Bac : Comment reconnaître la méthode exacte du sujet ?",
+  "description": "Apprends à reconnaître la méthode officielle en philosophie pour le bac en Algérie avec cet exercice dans le style du bac écrit par Fhemt.",
+  "date": "2026-12-21"
+ }
+]
